@@ -12,8 +12,8 @@ https://anicat-org.github.io/repository.anicat/
 
 Descarga `repository.anicat/repository.anicat-1.0.1.zip`, instálalo desde un ZIP en
 Kodi y abre **Instalar desde repositorio → AniCAT Repository → Add-ons de vídeo**.
-Las actualizaciones dependen de tenerlas habilitadas en Kodi. Google Drive 1.5.0
-y Cloud Drive Common 1.4.0 están disponibles en el repositorio oficial de Kodi.
+Las actualizaciones dependen de tenerlas habilitadas en Kodi. AniCAT 1.8.0 admite las carpetas paginadas de Google Drive 1.6.13
+y Cloud Drive Common 1.5.21, disponibles en el repositorio oficial de Kodi 21.
 
 ## Publicación
 
