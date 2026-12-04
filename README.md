@@ -6,14 +6,15 @@ Tras publicar, el workflow sincroniza el índice y el ZIP en
 `anicat-org/anicat-org.github.io` usando `KODI_FILE_SOURCE_DEPLOY_KEY`, una clave
 SSH con escritura limitada a ese repositorio público.
 
-Repositorio instalable para Kodi 21 o posterior, publicado en:
+Repositorio instalable para Kodi 20 o posterior, publicado en:
 
 https://anicat-org.github.io/repository.anicat/
 
-Descarga `repository.anicat/repository.anicat-1.0.1.zip`, instálalo desde un ZIP en
+Descarga `repository.anicat/repository.anicat-1.0.2.zip`, instálalo desde un ZIP en
 Kodi y abre **Instalar desde repositorio → AniCAT Repository → Add-ons de vídeo**.
+En Kodi 20, si ya tienes el repositorio 1.0.0 o 1.0.1, instala una vez el ZIP 1.0.2 encima desde **Instalar desde un archivo .zip**.
 Las actualizaciones dependen de tenerlas habilitadas en Kodi. AniCAT 1.8.0 admite las carpetas paginadas de Google Drive 1.6.13
-y Cloud Drive Common 1.5.21, disponibles en el repositorio oficial de Kodi 21.
+y Cloud Drive Common 1.5.21, disponibles en el repositorio oficial de Kodi 20 y 21.
 
 ## Publicación
 
@@ -50,5 +51,5 @@ junto a `addons.xml` en la raíz. La landing se conserva en `descargar.html`.
 GitHub redirige las URL anteriores del sitio de proyecto al dominio propio.
 
 La fuente alternativa https://anicat-org.github.io/ también sirve el instalador.
-El instalador 1.0.1 usa directamente `https://repo.ani.cat/repository.anicat`
+El instalador usa directamente `https://repo.ani.cat/repository.anicat`
 para evitar depender de redirecciones desde las URL anteriores.
