@@ -13,8 +13,10 @@ https://anicat-org.github.io/repository.anicat/
 Descarga `repository.anicat/repository.anicat-1.0.2.zip`, instálalo desde un ZIP en
 Kodi y abre **Instalar desde repositorio → AniCAT Repository → Add-ons de vídeo**.
 En Kodi 20, si ya tienes el repositorio 1.0.0 o 1.0.1, instala una vez el ZIP 1.0.2 encima desde **Instalar desde un archivo .zip**.
-Las actualizaciones dependen de tenerlas habilitadas en Kodi. AniCAT 1.8.0 admite las carpetas paginadas de Google Drive 1.6.13
-y Cloud Drive Common 1.5.21, disponibles en el repositorio oficial de Kodi 20 y 21.
+Las actualizaciones dependen de tenerlas habilitadas en Kodi.
+A partir de AniCAT 2 se necesita una cuenta de AniCAT con acceso al catálogo. La vinculación vigente se conserva.
+Para pedir acceso desde Kodi selecciona **Sol·licita accés** al abrir el complemento. Las fichas y los originales se sirven desde AniCAT.
+No se requieren cuentas de Google Drive ni claves de TMDB. [Guía de instalación](https://ani.cat/guia).
 
 ## Publicación
 

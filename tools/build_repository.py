@@ -111,7 +111,8 @@ def build(data, output, base_url=BASE_URL, expected_version=None):
       <img src="repository.anicat/icon.png" alt="AniCAT"><h1>AniCAT para Kodi</h1><p>Instala el repositorio una vez y recibe las nuevas versiones estables. Kodi 20 o posterior.</p>
       <p><a class="download" href="repository.anicat/''' + repo_package + '''">Descargar repositorio AniCAT</a></p>
       <ol><li>En Kodi, permite los orígenes desconocidos para instalar nuestro ZIP.</li><li>Abre Add-ons → Instalar desde un archivo .zip y selecciona el repositorio descargado.</li><li>En Instalar desde repositorio → AniCAT Repository → Add-ons de vídeo, instala AniCAT.</li><li>Mantén activadas las actualizaciones automáticas de AniCAT.</li></ol>
-      <p>Dependencias: Google Drive y Cloud Drive Common, disponibles en el repositorio oficial de Kodi. Si Kodi solicita una dependencia, comprueba que ese repositorio está habilitado.</p>
+      <p>Abre AniCAT y vincula tu cuenta con el código que aparece en Kodi. Si aún no tienes acceso al catálogo, elige «Sol·licita accés». Las vinculaciones vigentes se conservan al actualizar.</p>
+      <p>AniCAT 2 reproduce los originales del catálogo y sincroniza tu perfil principal. No necesitas configurar Google Drive ni TMDB. <a href="https://ani.cat/guia">Guía de instalación de AniCAT en Kodi</a></p>
       <p>Versión del addon: ''' + html.escape(version) + ''' · <a href="plugin.video.anicat/''' + package_name + '''">ZIP del addon</a></p>
       <p><a href="plugin.video.anicat/changelog-''' + version + '''.txt">Novedades</a> · <a href="repository.anicat/">Archivos del repositorio</a></p></html>''', encoding='utf-8')
     (output / repo_package).write_bytes((repo_dir / repo_package).read_bytes())
